@@ -1,0 +1,7 @@
+LangChain is a framework for building applications using LLMs.
+
+RAG (Retrieval-Augmented Generation) improves LLM responses by retrieving relevant data from a vector database.
+
+Vector databases store embeddings and allow semantic search.
+
+FAISS is a library for efficient similarity search.
